@@ -6,7 +6,7 @@ const STEPS = [
   ['index.html', '#services', 'Everything you do', 'Estate sales, pricing, clean-outs, downsizing and out-of-town families. Each one is spelled out so a family knows you handle it.'],
   ['index.html', '#companies', 'From estate sale to sold sign', 'This shows the whole path: sale, clean-out, repairs and staging. You decide which services stay, what they are called and what the package discount is.'],
   ['index.html', '#finds', 'Your best finds', 'Drop in photos of the great stuff that comes through your sales. Shoppers love it, and sellers see you know what things are worth.'],
-  ['index.html', '#team', 'Your story goes here', 'Your photo and your bio. How you got started, what you love finding, and why families trust you. People hire people.'],
+  ['index.html', '#team', 'Your story, first draft', 'Your photo goes here, next to a first draft of your bio. Change anything that does not sound like you. People hire people.'],
   ['index.html', '#contact', 'How families reach you', 'They fill this out and it comes to you. It is not hooked up yet. We connect it when you say go.'],
   ['sales.html', '#upcoming', 'Your sales page', 'Upcoming sales with the days, the hours and a countdown to doors open. These are samples. Yours would go here every week.'],
   ['sales.html', '#past', 'Keep your past sales', 'Right now old sales disappear. Keep them here with photos. You have run over 300, and every one helps people find you on Google.'],
